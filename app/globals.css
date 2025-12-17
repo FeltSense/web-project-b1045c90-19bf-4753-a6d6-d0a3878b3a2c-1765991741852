@@ -1,0 +1,119 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* 🎨 DESIGN CONTRACT - Brand Colors & Fonts */
+:root {
+  /* Typography */
+  --font-body: 'Inter', system-ui, sans-serif;
+  --font-heading: 'Plus Jakarta Sans', system-ui, sans-serif;
+  
+  /* Brand Colors - INDIGO PRIMARY */
+  --brand-primary: theme('colors.indigo.600');
+  --brand-primary-hover: theme('colors.indigo.700');
+  --brand-secondary: theme('colors.slate.900');
+  --brand-accent: theme('colors.emerald.500');
+  --brand-primary-light: theme('colors.indigo.50');
+}
+
+html { 
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-body);
+  background-color: #ffffff;
+  color: #0f172a;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: 1.1;
+}
+
+h1 {
+  font-size: clamp(2.25rem, 5vw, 3.75rem);
+  font-weight: 800;
+}
+
+h2 {
+  font-size: clamp(1.875rem, 4vw, 2.25rem);
+  font-weight: 700;
+}
+
+h3 {
+  font-size: clamp(1.25rem, 3vw, 1.5rem);
+  font-weight: 600;
+}
+
+/* 🎨 DESIGN CONTRACT ENFORCED CLASSES */
+.text-brand-primary { 
+  color: var(--brand-primary); 
+}
+
+.bg-brand-primary { 
+  background-color: var(--brand-primary); 
+}
+
+.bg-brand-primary-light { 
+  background-color: var(--brand-primary-light); 
+}
+
+.border-brand-primary { 
+  border-color: var(--brand-primary); 
+}
+
+/* Premium Button Styles */
+.btn-primary {
+  @apply bg-indigo-600 hover:bg-indigo-700 text-white font-semibold rounded-xl px-8 py-4 transition-all duration-300 shadow-sm hover:shadow-md;
+}
+
+.btn-secondary {
+  @apply bg-white border border-slate-200 text-slate-900 font-semibold rounded-xl px-8 py-4 transition-all duration-300 hover:border-slate-300 hover:shadow-sm;
+}
+
+/* Premium Card Styles */
+.card-premium {
+  @apply bg-white rounded-2xl shadow-sm border border-slate-100 p-8 transition-all duration-300 hover:shadow-md hover:-translate-y-1;
+}
+
+/* Section Backgrounds (FIXED - NO GRADIENTS) */
+.section-hero {
+  @apply bg-slate-950;
+}
+
+.section-services {
+  @apply bg-white;
+}
+
+.section-testimonials {
+  @apply bg-slate-50;
+}
+
+.section-pricing {
+  @apply bg-white;
+}
+
+.section-contact {
+  @apply bg-slate-900;
+}
+
+.section-footer {
+  @apply bg-slate-950;
+}
+
+/* Smooth transitions */
+* {
+  @apply transition-colors duration-300;
+}
+
+a {
+  @apply cursor-pointer;
+}
+
+/* Premium Typography */
+.text-balance {
+  text-wrap: balance;
+}
